@@ -1,0 +1,27 @@
+{
+  "scenario": "assemble2020",
+  "host": "localhost",
+  "port": 12300,
+  "scheduling": true,
+  "timeout": 3000,
+  "notifications": false,
+  "exceptions": false,
+
+  "entities" : {},
+  
+  "multi-entities": [
+    {
+      "name-prefix": "connectionA",
+      "username-prefix": "agentA",
+      "password": "1",
+      "print-iilang": false,
+      "print-json": false,
+      "start-index": 1,
+      "count": -1
+    }
+  ],
+
+  "status-entity": {
+    "name": "statusConnection"
+  }
+}
